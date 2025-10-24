@@ -14,32 +14,38 @@
     <!-- Body = innhold til nettsiden -->
     <header>
       <div>
-        <img class="logo" src="home.png" alt="Logo av et hus." />
-        <button id="button" class="buttonVisible"></button>
-        <!-- <button id="buttonTwo" class="buttonHidden"></button> -->
+        <img class="logo" src="/icons/homeIcon.png" alt="Logo av et hus." />
+        <button id="buttonTwo" class="buttonVisibleTwo buttonTwo"></button>
+        <button id="button" class="buttonHidden button"></button>
+        <button id="buttonThree" class="buttonVisibleMobile buttonThree"></button>
+        <button id="buttonFour" class="buttonHidden buttonFour"></button>
       </div>
-      <ul id="headerList" class="headerOpen">
+        <div id="headerListMobile" class="headerClose headerListMobile">
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+          </div>
+      <div id="headerList" class="headerOpen headerList">
+      <ul>
+        <li>
         <div>
-          <nav>
             <a href="">Hjem</a>
             <a href="">Om meg</a>
             <a href="">Prosjekter</a>
           </nav>
-        </div>
+        </li>
       </ul>
+    </div>
     </header>
 
     <main>
       <section class="hero">
         <!-- Hero / Hjem -->
-        <div>
-          <h1>Velkommen!</h1>
-          <p>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit.
-            Repellendus, quasi.
-          </p>
-        </div>
-        <img src="" alt="Bildet kommer" />
+        <div id="burgerDiv" class="burgerDiv">
+          <h1>Burger, Yeah</h1>
+        <button id="burgerButton" class="burgerButton"></button>
+      </div>
+
       </section>
 
       <section class="about">

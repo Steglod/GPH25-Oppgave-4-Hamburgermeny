@@ -80,17 +80,106 @@ img {
 
 .buttonVisible {
   display: flex;
+  background-image: url(/icons/burgerIcon.png);
+  background-size: contain;
+  background-position: center;
+  height: 34px;
+  width: 34px;
+}
+
+.buttonVisibleTwo {
+  display: flex;
+  background-image: url(/icons/closeRed.png);
+  background-size: contain;
+  background-position: center;
+  height: 34px;
+  width: 34px;
 }
 
 .buttonHidden {
   display: none;
 }
+.burgerDiv {
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+}
 
+.burgerButton {
+display: flex;
+background-image: url(/images/amirali-mirhashemian-9hIJ4ZLMnZA-unsplash.jpg);
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
+width: 550px;
+height: 348px;
+
+}
+
+.headerListMobile {
+  display: none;
+}
+
+.buttomThree {
+  display: none;
+}
+
+.buttomFour {
+  display: none;
+}
+
+.buttonVisibleMobile {
+  display: none;
+}
+
+.buttonVisibleTwoMobile {
+  display: none;
+}
 @media (max-height: 426px) {
-  .headerNav {
-    display: hidden;
+  .headerList {
+    display: none;
   }
 
-  .hidden {
-  }
+  .burgerDiv {
+  max-width: 80%;
+}  
+
+.burgerButton {
+  max-width: 80%;
+}
+
+.buttom {
+  display: none;
+}
+
+.buttomTwo {
+  display: none;
+}
+
+.buttonVisibleMobile {
+  display: flex;
+  background-image: url(/icons/burgerIcon.png);
+  background-size: contain;
+  background-position: center;
+  height: 34px;
+  width: 34px;
+}
+
+.buttonVisibleTwoMobile {
+  display: flex;
+  background-image: url(/icons/closeRed.png);
+  background-size: contain;
+  background-position: center;
+  height: 34px;
+  width: 34px;
+}
+
+.buttonVisible {
+  display: none;
+}
+
+.buttonVisibleTwo {
+  display: none;
+}
 }
